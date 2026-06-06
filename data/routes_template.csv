@@ -1,0 +1,6 @@
+route_id,from_node,to_node,route_type,altitude_m,description
+R1,D0,G1,main,50,校外前置仓至校园入口的主航段
+R2,G1,T1,main,60,校园入口至空中转折点
+R3,T1,P1,delivery,60,转折点至邮政所附近配送节点
+R4,T1,P2,delivery,65,转折点至教学区配送节点
+R5,T1,P3,delivery,70,转折点至宿舍区配送节点
